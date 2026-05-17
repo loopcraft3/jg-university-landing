@@ -7,6 +7,7 @@ A modern, fully responsive landing page redesign for [JG University](https://jgu
 ## 🚀 Live Demo
 
 👉 [View Live Site](https://jg-university-landing-three.vercel.app/) 
+https://jg-university-landing-three.vercel.app/
 
 ## 📸 Preview
 
